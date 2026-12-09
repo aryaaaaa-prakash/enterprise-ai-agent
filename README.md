@@ -159,7 +159,7 @@ enterprise-ai-agent-platform/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/razi-dev/enterprise-ai-agent.git
+git clone https://github.com/aryaaaaa-prakash/enterprise-ai-agent.git
 cd enterprise-ai-agent
 ```
 
